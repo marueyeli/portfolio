@@ -1,0 +1,347 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Interior Design Studio Branding Mock-Up </title>
+<link rel="icon" href="firework.png" />	
+	
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+		}body {
+			overflow-x:hidden;
+		
+		} @font-face {
+			font-family: Questrial;
+			src: url("Questrial-Regular.ttf")
+		} h1 {
+			font: 36pt/1.4em Questrial, sans-serif;
+			color:#92538B;
+			grid-area: 2/1/3/4;
+			width: auto;
+			max-width: 100%;
+			// margin-left: 5px;
+			margin: 0 5px 16px 5px;
+			box-sizing: border-box;
+			overflow-wrap: break-word;
+		} header {
+			width: 100%;
+			//width: 1080px;
+			// max-width: 98%;
+			display: flex;
+			justify-content: space-between;
+			align-items: flex-start;
+		} .cloudright-png {
+			margin: 30px 0 0 auto;
+			height: auto;
+			width: 400px;
+			box-shadow: none;
+			// opacity: 1.0;
+			// float: right;
+			animation-name: FadeRightIn; 
+			animation-duration: 7s;
+			animation-fill-mode: forwards;
+			// animation-timing-function: linear;
+			animation-timing-function: ease-out;
+			animation-iteration-count: 1;
+		} #alignment {
+			// gray textbox;
+			width: 1080px;
+			max-width: 98%;
+			height: auto;
+			margin: 0 auto 72px auto;
+			padding: 0;
+		} #textbox {
+        	box-sizing: border-box;
+			width: 100%;
+			// width: 1080px;
+			// max-width: 98%;
+        	height: auto;
+        	margin: 50px auto;
+        	background: none;
+        	// box-shadow: 2px 3px 6px gainsboro;
+        	border: none;
+        	// display: grid;
+			// grid-template: repeat(2,1fr) / repeat(3,1fr);
+			// grid template research;
+			// justify-items: center;
+		
+		
+		} menu {
+			display: flex;
+			align-items: flex-start;
+			column-gap: 6px;
+			margin: 30px 0 0 5px;
+			padding: 0;
+			list-style: none;
+		}menu li, menu a li:hover {
+			width: auto;
+			height: 35px;
+			padding: 0 12px;
+			margin: 0;
+			border-radius: 6px;
+			list-style: none;
+			text-align: center;
+			font: 14pt/1.8em Questrial;
+			display: inline-block;
+			box-sizing: border-box;
+		} menu a:first-of-type li, menu a:first-of-type li:hover, menu > li:first-of-type, menu > li:first-of-type:hover {
+			padding-left: 0;
+		
+		} @keyframes FadeRightIn {
+			0% {
+        		opacity: 0; 
+				transform: translateX(-100vw);
+			}20% { opacity:1; 
+			}100% {
+       			opacity: 1; 
+				transform: translateX(20px);
+			}
+		
+		}a li {
+			color: #92538B;
+			border: 1px solid transparent;
+		}a li:hover {
+			border: 1px solid #C193BC;
+			// width: 110px;
+			// height: 35px;
+			// margin: 30px auto 0 30px;
+		}a {
+			text-decoration: none;
+		} p {
+				font:17.5pt/1.5em Questrial, sans-serif;
+				color:#92538B;
+				width: 100%;
+				// width: 600px;
+				max-width: 850px;
+				margin: 0 0 0 auto;
+				// margin: 20px auto 50px 50px;
+				// padding: auto auto auto 50px;
+				// float: right;
+				text-align: left;
+				padding: 24px;
+				box-sizing: border-box;
+		} .long-jpg {
+				margin: 6px 60px 24px 5px;
+				// margin: 6px 24px 24px 0;
+				// margin: 6px auto 24px auto;
+				// border: 1px solid #8BA797;
+				// width: 320px;
+				width: 485px;
+				max-width: 100%;
+				height: auto;
+				float: left;
+		}.med-jpg {
+				display: block;
+				// width: 1080px;
+				width: 100%;
+				max-width: 485px;
+				height: auto;
+				margin: 175px auto 0;
+				// margin: 24px auto ;
+				float: left;
+		}.short-jpg {
+				display: block;
+				// width: 1080px;
+				width: 100%;
+				max-width: 485px;
+				height: auto;
+				margin: -120px 60px 48px 5px;
+				// margin: 24px 60px 48pc 5px;
+				// margin: 0 auto 48px;
+				// margin: 24px auto ;
+				float: left;
+		} footer {
+			clear: both;
+			width: 100%;
+			text-align: center;
+			font: 11pt/1.4em Questrial, sans-serif;
+			color: #BDC9E4;
+			// margin-top: 24px;
+			// margin-bottom: 24px;
+			padding 24px 0;
+			opacity: 0.8;
+			// float: left;
+		}
+		
+		@media only screen and (max-width: 1080px) {
+			menu {
+				// display: flex;
+				// align-items: flex-start;
+				column-gap: 6px;
+				margin: 30px 0 0 5px;
+			} menu li, menu a li:hover {
+				// margin: 0;
+				// width: auto;
+				padding: 0 10px;
+			}
+			menu a:first-of-type li,
+			menu a:first-of-type li:hover,
+			menu > li:first-of-type,
+			menu > li:first-of-type:hover {
+				padding-left: 0;
+			}h1 {
+				font-size: 26pt;
+				line-height: 1.3em;
+				width: auto;
+				box-sizing: border-box;
+				width: 100%;
+				// max-width: 562px;
+				max-width: 100%;
+				// margin: 0 auto 0 5px ;
+				margin: 0 5px 16px 5px;
+				text-align: left;
+				
+			
+			}.cloudright-png {
+				width: 45%;
+				max-width: 350px;
+			} #textbox {
+				// grid-template-columns: repeat(2, 1fr);
+				// grid-template-rows: repeat(3, 1fr);
+				// grid-template: repeat(3,1fr) / repeat(2,1fr);
+				margin-top: 45px;
+			
+			} @keyframes FadeRightIn { 0% {
+				transform: translateX(-300%);
+			}100% {
+				transform: translateX(0);
+			} p {
+				width: 94%;
+				max-width: 824px;
+			} .long-jpg {
+				width: 94%;
+				max-width: 824px;
+				height: auto;
+				margin-right: 32px;
+			}.med-jpg {
+				width: 280px;
+				max-width: 45%;
+				margin-right: 32px;
+				// margin-top: -10px;
+			}.short-jpg {
+				width: 280px;
+				max-width: 45%;
+				margin-right: 32px;
+			}
+	}
+}
+		@media only screen and (max-width: 768px) {
+			header {
+				flex-direction: row;
+				justify-content: space-between;
+				align-items: flex-start;
+			}menu {
+				margin: 20px 0 0 5px;
+				column-gap: 4px;
+			}menu li, menu a li:hover {
+				padding: 0 8px;
+				font-size: 12pt;
+			}menu a:first-of-type li,
+			menu a:first-of-type li:hover,
+			menu > li:first-of-type,
+			menu > li:first-of-type:hover {
+				padding-left: 0;
+			} .cloudright-png {
+				width: 48%;
+				max-width: 220px;
+				margin: 16px 0 0 auto;
+			} h1 {
+				// font-size: 24pt;
+				font-size: 20pt;
+				width: auto;
+				max-width: 100%;
+				// max-width: 350px;
+				// margin: 12px auto 0 5px;
+				margin: 12px 5px 16px 5px;
+				text-align: left;
+				line-height: 1.3em;
+				box-sizing: border-box;
+			} #textbox {
+				// grid-template: repeat(6, 1fr) / 1fr;
+				// grid-template-columns: 1fr;
+				// grid-template-rows: repeat(6, 1fr);
+				width: 100%;
+				height: auto;
+				// grid-row-gap: 40px;
+				padding: 32pz 0 72px 0;
+				// grid-row-gap: 24px;
+				// padding-bottom: 72px;
+			}#textbox figure{
+				width: 80vw;
+				height: auto;
+				margin: 0 auto;
+				//height: 80vw;
+				// margin: 24px auto;
+			}#textbox img {
+				display: block;
+				width: 80vw;
+				height: 80vw;
+			
+			 } p {
+				// width: 600px;
+				width: 92%;
+				max-width: 100%;
+				font-size: 13pt;
+				line-height: 1.5em;
+				margin: 0 auto;
+				// margin: 20px auto 50px auto;
+				margin: 0 auto; 
+				// padding: auto auto auto 50px;
+				padding: 12px 0; 
+				// float: center;
+				
+			
+			
+			}.long-jpg, .short-jpg, .med-jpg {
+				float: none;
+				display: block;
+				// width: 92%;
+				width: 92%;
+				max-width: 100%;
+				height: auto;
+				object-fit: contain;
+				margin: 24px auto;
+				
+			}
+			
+	}
+
+		
+}
+</style>
+	
+</head>
+<body>
+	
+	<div id="alignment">
+	<header>
+		<menu>
+			<a href="NayeliMarurePortfolio.html"> <li>Portfolio </li> </a>
+			<a href="form.html"> <li>About Me</li> </a>
+			<a href="form.html"> <li>Contact Me</li> </a>
+		</menu>
+		<img src="cloudy-copy.png" alt="animate" class="cloudright-png" />
+	</header>
+	<h1>Interior Design Studio Branding Mock-Up</h1>
+		
+		
+	<div id="textbox">
+		<img class="long-jpg" src="LongNewsletter.jpg" alt="Long" /> 
+		<p>
+			This newsletter consists of recommendations of Danish Pastel decorations for the subscriber's home. As well as examples of the locations they may be in. The images included are to sell the idea to other people who may be interested in trying out a different aesthetic for their home decor. It gives them an idea of what their home could look like if they hire us as interior designers.
+			I chose the Danish Pastel aesthetic as inspiration for the mock-up interior design studio's interior decorations. For the studio's logo, I went with a Y2K aesthetic to embrace the studio's unique brand identity and set it apart from other niche interior design studios in the market.
+		</p>
+		<img class="med-jpg" src="MediumNewsletter.jpg" alt="designs" />
+		<img class="short-jpg" src="ShortNewsletter.jpg" alt="designs" />
+		<footer> 
+		</footer>
+	</div>
+		
+		
+		
+	</div>
+	</// img class="firework" src="firework.png">
+</body>
+</html>
