@@ -1,0 +1,308 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Magazine Article Movie Poster</title>
+<link rel="icon" href="firework.png" />	
+	
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+		}body {
+			overflow-x:hidden;
+		
+		} @font-face {
+			font-family: Questrial;
+			src: url("Questrial-Regular.ttf")
+		} h1 {
+			font: 36pt/1.4em Questrial, sans-serif;
+			color:#92538B;
+			grid-area: 2/1/3/4;
+			margin-left: 5px;
+		} header {
+			width: 100%;
+			//width: 1080px;
+			// max-width: 98%;
+			display: flex;
+			justify-content: space-between;
+			align-items: flex-start;
+		} .cloudright-png {
+			margin: 30px 0 0 auto;
+			height: auto;
+			width: 400px;
+			box-shadow: none;
+			// opacity: 1.0;
+			// float: right;
+			animation-name: FadeRightIn; 
+			animation-duration: 7s;
+			animation-fill-mode: forwards;
+			// animation-timing-function: linear;
+			animation-timing-function: ease-out;
+			animation-iteration-count: 1;
+		} #alignment {
+			// gray textbox;
+			width: 1080px;
+			max-width: 98%;
+			height: auto;
+			margin: 0 auto 72px auto;
+			padding: 0;
+		} #textbox {
+        	box-sizing: border-box;
+			width: 100%;
+			// width: 1080px;
+			// max-width: 98%;
+        	height: auto;
+        	margin: 50px auto;
+        	background: none;
+        	// box-shadow: 2px 3px 6px gainsboro;
+        	border: none;
+			
+		
+		
+		} menu {
+			display: flex;
+			align-items: flex-start;
+			column-gap: 6px;
+			margin: 30px 0 0 5px;
+			padding: 0;
+			list-style: none;
+		}menu li, menu a li:hover {
+			width: auto;
+			height: 35px;
+			padding: 0 12px;
+			margin: 0;
+			border-radius: 6px;
+			list-style: none;
+			text-align: center;
+			font: 14pt/1.8em Questrial;
+			display: inline-block;
+			box-sizing: border-box;
+		} menu a:first-of-type li, menu a:first-of-type li:hover, menu > li:first-of-type, menu > li:first-of-type:hover {
+			padding-left: 0;
+		
+		} @keyframes FadeRightIn {
+			0% {
+        		opacity: 0; 
+				transform: translateX(-100vw);
+			}20% { opacity:1; 
+			}100% {
+       			opacity: 1; 
+				transform: translateX(20px);
+			}
+		
+		}a li {
+			color: #92538B;
+			border: 1px solid transparent;
+		}a li:hover {
+			border: 1px solid #C193BC;
+			// width: 110px;
+			// height: 35px;
+			// margin: 30px auto 0 30px;
+		}a {
+			text-decoration: none;
+		} p {
+				font:17.5pt/1.5em Questrial, sans-serif;
+				color:#92538B;
+				width: 100%;
+				// width: 600px;
+				max-width: 850px;
+				margin: 0 0 0 auto;
+				// margin: 20px auto 50px 50px;
+				// padding: auto auto auto 50px;
+				// float: right;
+				text-align: left;
+				padding: 24px;
+				box-sizing: border-box;
+		} .moviecover-png {
+				margin: 6px 60px 24px 5px;
+				// margin: 6px 24px 24px 0;
+				// margin: 6px auto 24px auto;
+				border: 1px solid whitesmoke;
+				box-shadow: 2px 3px 6px whitesmoke;
+				width: 485px;
+				// width: 580px;
+				max-width: 100%;
+				height: auto;
+				float: left;
+		}.article-png {
+				display: block;
+				// width: 1080px;
+				border: 1px solid whitesmoke;
+				box-shadow: 2px 3px 6px whitesmoke;
+				width: 100%;
+				max-width: 900px;
+				height: auto;
+				margin: 96px 48px 30px auto;
+		} footer {
+			text-align: center;
+			font: 11pt/1.4em Questrial, sans-serif;
+			color: #BDC9E4;
+			margin-top: 24px;
+			margin-bottom: 48px;
+			opacity: 0.8;
+			float: left;
+		}
+		
+		@media only screen and (max-width: 1080px) {
+			menu {
+				// display: flex;
+				// align-items: flex-start;
+				column-gap: 6px;
+				margin: 30px 0 0 5px;
+			} menu li, menu a li:hover {
+				// margin: 0;
+				// width: auto;
+				padding: 0 10px;
+			}
+			menu a:first-of-type li,
+			menu a:first-of-type li:hover,
+			menu > li:first-of-type,
+			menu > li:first-of-type:hover {
+				padding-left: 0;
+			}h1 {
+				font-size: 28pt;
+				box-sizing: border-box;
+				width: 100%;
+				max-width: 562px;
+				margin: 0 auto 0 5px ;
+				text-align: left;
+				
+			
+			}.cloudright-png {
+				width: 45%;
+				max-width: 350px;
+			} #textbox {
+				// grid-template-columns: repeat(2, 1fr);
+				// grid-template-rows: repeat(3, 1fr);
+				// grid-template: repeat(3,1fr) / repeat(2,1fr);
+				margin-top: 45px;
+			} @keyframes FadeRightIn { 0% {
+				transform: translateX(-300%);
+			}100% {
+				transform: translateX(0);}
+			} p {
+				width: 94%;
+				max-width: 824px;
+			} .article-png {
+				width: 94%;
+				max-width: 824px;
+				height: auto;
+				
+			}.moviecover-png {
+				width: 380px;
+				// width: 410px;
+				// max-width: 45%;
+				max-width: 50%;
+				height: auto;
+				margin-right: 32px;
+			}
+}
+			
+		@media only screen and (max-width: 768px) {
+			header {
+				flex-direction: row;
+				justify-content: space-between;
+				align-items: flex-start;
+			}menu {
+				margin: 20px 0 0 5px;
+				column-gap: 4px;
+			}menu li, menu a li:hover {
+				padding: 0 8px;
+				font-size: 12pt;
+			}menu a:first-of-type li,
+			menu a:first-of-type li:hover,
+			menu > li:first-of-type,
+			menu > li:first-of-type:hover {
+				padding-left: 0;
+			}.cloudright-png {
+				width: 48%;
+				max-width: 220px;
+				margin: 16px 0 0 auto;
+			}h1 {
+				font-size: 24pt;
+				max-width: 400px;
+				margin: 12px auto 0 5px;
+				text-align: left;
+			}#textbox {
+				width: 100%;
+				height: auto;
+				// grid-row-gap: 40px;
+				padding: 32pz 0 72px 0;
+				// grid-row-gap: 24px;
+				// padding-bottom: 72px;
+			
+			}figcaption {
+				font: 16pt/1.4em Questrial;
+				margin: 14px 0 0 0;
+				padding: 0;
+				// margin: 24px auto 48px;
+				// padding-bottom: 24px;
+			}.moviecover-png {
+				float: none;
+				display: block;
+				// width: 180vw;
+				width: 92%;
+				max-width: 500px;
+				height: auto;
+				object-fit: contain;
+				margin: 0 auto 24px auto;
+			 } p {
+				// width: 600px;
+				width: 92%;
+				max-width: 100%;
+				font-size: 13pt;
+				line-height: 1.5em;
+				margin: 0 auto;
+				// margin: 20px auto 50px auto;
+				// padding: auto auto auto 50px;
+				// float: center;
+			
+			
+			}.article-png {
+				display: block;
+				// width: 92%;
+				width: 100%;
+				max-width: 100%;
+				height: auto;
+				object-fit: contain;
+				margin: 24px auto;
+			}
+			
+	}
+
+		
+}
+</style>
+	
+</head>
+<body>
+	
+	<div id="alignment">
+	<header>
+		<menu>
+			<a href="NayeliMarurePortfolio.html"> <li>Portfolio </li> </a>
+			<a href="AboutMe.html"> <li>About Me</li> </a>
+			<a href="form.html"> <li>Contact Me</li> </a>
+		</menu>
+		<img src="cloudy-copy.png" alt="animate" class="cloudright-png" />
+	</header>
+	<h1>Magazine Article on a Movie Poster Mock-Up</h1>
+		
+		
+	<div id="textbox">
+		<img class="moviecover-png" src="moviepostmagcover.jpg" alt="Nayeli M." /> 
+		<p>
+			This magazine article was based off a Movie Poster about What Could've Been. During that time, I was depressed and was inspired to do something about grieving of What Could've Been. The addition of a Sylvia Plath quote was a cherry-on-top because unfortunately, it's suspected that Plath suffered from depression and later committed suicide. The title was intentionally designed with various sizes and styles in order to grab the readers attention.
+		</p>
+<img class="article-png" src="moviepostmag copy.jpg" alt="illustration by Nayeli Marure" />
+		<footer> Illustration by Nayeli Marure
+		</footer>
+	</div>
+		
+		
+		
+	</div>
+	</// img class="firework" src="firework.png">
+</body>
+</html>
