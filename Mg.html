@@ -1,0 +1,322 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title> Literature Magazine Branding Mock-up </title>
+<link rel="icon" href="firework.png" />	
+	
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+		}body {
+			overflow-x:hidden;
+		
+		} @font-face {
+			font-family: Questrial;
+			src: url("Questrial-Regular.ttf")
+		} h1 {
+			font: 36pt/1.4em Questrial, sans-serif;
+			color:#92538B;
+			// grid-area: 2/1/3/4;
+			width: auto;
+			max-width: 100%;
+			// margin-left: 5px;
+			margin: 0 5px 16px 5px;
+			box-sizing: border-box;
+			overflow-wrap: break-word;
+		} header {
+			width: 100%;
+			//width: 1080px;
+			// max-width: 98%;
+			display: flex;
+			justify-content: space-between;
+			align-items: flex-start;
+		} .cloudright-png {
+			margin: 30px 0 0 auto;
+			height: auto;
+			width: 400px;
+			box-shadow: none;
+			// opacity: 1.0;
+			// float: right;
+			animation-name: FadeRightIn; 
+			animation-duration: 7s;
+			animation-fill-mode: forwards;
+			// animation-timing-function: linear;
+			animation-timing-function: ease-out;
+			animation-iteration-count: 1;
+		} #alignment {
+			// gray textbox;
+			width: 1080px;
+			max-width: 98%;
+			height: auto;
+			margin: 0 auto 72px auto;
+			padding: 0;
+		} #textbox {
+        	box-sizing: border-box;
+			width: 100%;
+			// width: 1080px;
+			// max-width: 98%;
+        	height: auto;
+        	margin: 50px auto;
+        	background: none;
+        	// box-shadow: 2px 3px 6px gainsboro;
+        	border: none;
+			// justify-items: center;
+		
+		
+		} menu {
+			display: flex;
+			align-items: flex-start;
+			column-gap: 6px;
+			margin: 30px 0 0 5px;
+			padding: 0;
+			list-style: none;
+		}menu li, menu a li:hover {
+			width: auto;
+			height: 35px;
+			padding: 0 12px;
+			margin: 0;
+			border-radius: 6px;
+			list-style: none;
+			text-align: center;
+			font: 14pt/1.8em Questrial;
+			display: inline-block;
+			box-sizing: border-box;
+		} menu a:first-of-type li, menu a:first-of-type li:hover, menu > li:first-of-type, menu > li:first-of-type:hover {
+			padding-left: 0;
+		
+		} @keyframes FadeRightIn {
+			0% {
+        		opacity: 0; 
+				transform: translateX(-100vw);
+			}20% { opacity:1; 
+			}100% {
+       			opacity: 1; 
+				transform: translateX(20px);
+			}
+		
+		}a li {
+			color: #92538B;
+			border: 1px solid transparent;
+		}a li:hover {
+			border: 1px solid #C193BC;
+			// width: 110px;
+			// height: 35px;
+			// margin: 30px auto 0 30px;
+		}a {
+			text-decoration: none;
+		
+		}.row {
+			display: flex;
+			align-items: flex-start;
+			justify-content: space-between;
+			grid-row-gap: 80px;
+			width: 100%;
+			margin-bottom: 48px;
+			box-sizing: border-box;
+		
+		
+		}.cover-png {
+			width: 485px;
+			max-width: 50%;
+			height: auto;
+			margin: 0 64px 0 5px;
+			// margin-left: 5px;
+			flex-shrink: 0;
+		} .contents-png,.article-png {
+			width: 585px;
+			max-width: 55%;
+			height: auto;
+			flex-shrink: 0;
+		} .contents-png {
+			margin-right: 5px;
+		} .article-png {
+			margin-left: 5px;
+		} .p1, .p2, .p3 {
+			flex: 1;
+			font: 17.5pt/1.5em Questrial, sans-serif;
+			color: #92538B;
+			margin: 0;
+			padding: 24px 5px;
+			box-sizing: border-box;
+		} .p1, .p3 {
+			text-align: left;
+		} .p2 {
+			// text-align: right;
+			padding : 24px 36px 24px 0;
+		} .p3 {
+			text-align: left;
+			// padding: 24px 20px 24px 36px;
+			padding-left: 48px;
+		} .p1 {
+			padding: 24px 5px 24px 20px; /* left for p1 */
+
+		}
+		
+		@media only screen and (max-width: 1080px) {
+			menu {
+				// display: flex;
+				// align-items: flex-start;
+				column-gap: 6px;
+				margin: 30px 0 0 5px;
+			} menu li, menu a li:hover {
+				// margin: 0;
+				// width: auto;
+				padding: 0 10px;
+			}
+			menu a:first-of-type li,
+			menu a:first-of-type li:hover,
+			menu > li:first-of-type,
+			menu > li:first-of-type:hover {
+				padding-left: 0;
+			}h1 {
+				font-size: 26pt;
+				line-height: 1.3em;
+				width: auto;
+				// width: 100%;
+				// max-width: 562px;
+				max-width: 100%;
+				// margin: 0 auto 0 5px ;
+				margin: 0 5px 16px 5px;
+				text-align: left;
+				box-sizing: border-box;
+			
+			}.cloudright-png {
+				width: 45%;
+				max-width: 350px;
+			} #textbox {
+				margin-top: 45px;
+			
+			} @keyframes FadeRightIn { 0% {
+				transform: translateX(-300%);
+			}100% {
+				transform: translateX(0);}
+			} .row {
+				grid-row-gap: 28px;
+			} .cover-png, .contents-png, .article-png {
+				width: 45%;
+				max-width: 420px;
+				height: auto;
+			} .p1, .p2, .p3 {
+				font-size: 15pt;
+				padding: 12px 5px;
+			} .p3 {
+				padding-left: 32px;
+				
+			
+			}
+		}
+
+		@media only screen and (max-width: 768px) {
+			header {
+				flex-direction: row;
+				justify-content: space-between;
+				align-items: flex-start;
+			}menu {
+				margin: 20px 0 0 5px;
+				column-gap: 4px;
+			}menu li, menu a li:hover {
+				// height: 28px;
+				padding: 0 8px;
+				font-size: 12pt;
+				// line-height: 1.6em;
+			}menu a:first-of-type li,
+			menu a:first-of-type li:hover,
+			menu > li:first-of-type,
+			menu > li:first-of-type:hover {
+				padding-left: 0;
+			}.cloudright-png {
+				width: 48%;
+				max-width: 220px;
+				margin: 16px 0 0 auto;
+			}h1 {
+				// font-size: 24pt;
+				font-size: 20pt;
+				width: auto;
+				max-width: 100%;
+				// max-width: 350px;
+				// margin: 12px auto 0 5px;
+				margin: 12px 5px 16px 5px;
+				text-align: left;
+				line-height: 1.3em;
+				box-sizing: border-box;
+			}#textbox {
+				width: 100%;
+				height: auto;
+				// grid-row-gap: 40px;
+				padding: 32pz 0 72px 0;
+				// grid-row-gap: 24px;
+				// padding-bottom: 72px;
+			
+			
+			}.row {
+				flex-direction: column;
+				align-items: center;
+				grid-row-gap: 16px;
+				margin-bottom: 32px;
+			}.contents-png {
+				order: -1; 
+			}.cover-png, .contents-png, .article-png {
+				width: 92%;
+				max-width: 100%;
+				height: auto;
+				margin: 0 auto;
+			}.p1, .p2, .p3 {
+				width: 92%;
+				max-width: 100%;
+				font-size: 13pt;
+				line-height: 1.5em;
+				margin: 0 auto;
+				padding: 12px 0;
+				text-align: left;
+				
+	}
+
+		
+}
+</style>
+	
+</head>
+<body>
+	
+	<div id="alignment">
+	<header>
+		<menu>
+			<a href="NayeliMarurePortfolio.html"> <li>Portfolio </li> </a>
+			<a href="form.html"> <li>About Me</li> </a>
+			<a href="form.html"> <li>Contact Me</li> </a>
+		</menu>
+		<img src="cloudy-copy.png" alt="animate" class="cloudright-png" />
+	</header>
+	<h1>Literature Magazine Branding Mock-Up</h1>
+		
+		
+	<div id="textbox">
+		<div class="row">		
+			<img class="cover-png" src="250MAG.png" alt="Front Cover" /> 
+			<p
+			class="p1"> The concept for this magazine is mainly about books and discussing how classic (and contemporary) literature applies to today’s contemporary issues and modern ideologies. It will be compromised with contemporary essays written by intellectual writers to share different perspectives on different pieces of literature. Not only will it include interesting essays but recommendations for readers about any fictional and non-fictional books, classics and contemporary genres.
+		</p>
+		
+		 </div>
+
+	<div class="row">
+		<p class="p2">The Table of Contents showcases the variety of topics in the First Issue, Second Volume.</p>
+		<img class="contents-png" src="250MAG2.png" alt="table of contents" />
+	</div>
+
+	<div class="row">
+		<img class="article-png" src="250MAG22Red.png" alt="magazine layout article" />
+		<p class="p3">In this section, the half of an article from Harvard's The Art of Reading Spring 2016 Projects is referenced as an idea of the magazine's themes.</p>
+	
+		<footer> 
+		</footer>
+	</div>
+		
+		
+		
+	</div>
+	</// img class="firework" src="firework.png">
+</body>
+</html>
